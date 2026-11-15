@@ -2,9 +2,9 @@
 
 *Mohamed Abdelazim Elgohary · محمد عبد العظيم الجوهري*
 
-Mobile & Product Engineer with a QA/SDET background. I build released mobile apps and end-to-end product systems while keeping ownership and release status explicit.
+Software Engineer with a QA/SDET background. I build released mobile apps and end-to-end product systems while keeping ownership and release status explicit.
 
-[Portfolio](https://mohamedelgohary.dev) · [LinkedIn](https://www.linkedin.com/in/mohamed-elgohary8)
+[Portfolio](https://mohamedelgohary.dev) · [LinkedIn](https://www.linkedin.com/in/mohamed-elgohary8) · [YouTube](https://www.youtube.com/@mohamedelgohary8) · [X](https://x.com/mohamed_gohary_) · [Instagram](https://www.instagram.com/mohamed.abdelazim.elgohary/) · [TikTok](https://www.tiktok.com/@mohamedelgohary.dev) · [Facebook](https://www.facebook.com/mohamed.abdelazim.elgohary/) · [Medium](https://medium.com/@mohamed.abdelazim.elgohary) · [dev.to](https://dev.to/mohamedelgohary) · [Email](mailto:mohamed.abdelazim.elgohary@gmail.com)
 
 ## Tech focus
 
